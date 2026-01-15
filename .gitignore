@@ -1,0 +1,32 @@
+# Java / Maven
+backend/target/
+backend/*.log
+backend/.factorypath
+backend/.project
+backend/.settings/
+backend/.classpath
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/dist-electron/
+frontend/.env
+frontend/.env.local
+frontend/*.log
+frontend/.vite/
+
+# IDEs / Editors
+.idea/
+.vscode/
+*.swp
+*.swo
+*.DS_Store
+
+# Java / Spring
+.mvn/
+mvnw
+mvnw.cmd
+
+# Temp
+tmp/
+temp/
